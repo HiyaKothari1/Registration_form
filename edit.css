@@ -1,0 +1,68 @@
+.edit-layout{
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 30px;
+    align-items: start;
+}
+
+.edit-form h2 i{
+    color: #0d2763;
+    margin-right: 10px;
+}
+
+.cancel-btn{
+    background-color: #64748b !important;
+}
+
+.student-preview{
+    background-color: #f4f0ff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(1, 11, 43, 0.25);
+    text-align: center;
+}
+
+.student-preview h3{
+    color: #030f29;
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.preview-photo{
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background-color: #d4e0f5;
+    color: #04163a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 auto 20px;
+}
+
+.student-preview h4{
+    font-size: 24px;
+    color: #030f29;
+    margin-bottom: 12px;
+}
+
+.student-preview p{
+    color: #1f2937;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 900px){
+    .edit-layout{
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px){
+    .student-preview{
+        padding: 18px;
+        border-radius: 10px;
+    }
+}

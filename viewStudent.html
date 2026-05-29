@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Students</title>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link href="common.css" rel="stylesheet"/>
+    <link href="view.css" rel="stylesheet"/>
+</head>
+<body>
+    <div class="mainContainer">
+        <div class="sidebarMenu">
+            <div class="studentPortal">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <a href="#">Student Portal</a>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li>
+                       <a href="addStudent.html"><i class="fa-solid fa-user-graduate"></i>Add Student</a>
+                    </li>
+                    <li class="active">
+                        <a href="viewStudent.html"><i class="fa-solid fa-users-viewfinder"></i>View Students</a>
+                    </li>
+                    <li>
+                       <a href="editStudents.html"><i class="fa-solid fa-user-pen"></i>Edit Students</a>
+                    </li>
+                    <li>
+                       <a href="#"><i class="fa-solid fa-chart-bar"></i>Dashboard</a>
+                    </li>
+                    <li>
+                       <a href="#" id="sidebarExportBtn"><i class="fa-solid fa-file-excel"></i>Export to excel</a>
+                    </li>
+                    <li>
+                       <a href="#"><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="sidebar-illustration">
+                <img src="assets/books-cap.png" alt="Books with graduation cap">
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="table-container">
+                <div class="table-header">
+                    <h2><i class="fa-solid fa-address-book"></i> Student List</h2>
+                    <button class="export-btn" type="button">
+                        <i class="fa-solid fa-file-excel"></i> Export to Excel
+                    </button>
+                </div>
+
+                <div class="table-tools">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search by name, email, course..." id="studentSearch">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+
+                    <select id="courseFilter">
+                        <option value="">All Courses</option>
+                        <option>B.Tech CSE</option>
+                        <option>B.Tech AI</option>
+                        <option>B.Tech ECE</option>
+                        <option>B.Tech ML</option>
+                        <option>B.Tech Civil</option>
+                        <option>B.Tech Mechanical</option>
+                    </select>
+
+                    <select id="genderFilter">
+                        <option value="">All Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Others</option>
+                    </select>
+                </div>
+
+                <div class="student-table-wrapper">
+                    <table class="student-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Photo</th>
+                                <th>Full Name</th>
+                                <th>Email</th>
+                                <th>Phone</th>
+                                <th>Course</th>
+                                <th>City</th>
+                                <th>Joined On</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="studentTableBody">
+                            <tr data-course="B.Tech CSE" data-gender="Male">
+                                <td>1</td>
+                                <td><div class="student-photo">AK</div></td>
+                                <td>Amit Kumar</td>
+                                <td>amit@gmail.com</td>
+                                <td>9876543210</td>
+                                <td>B.Tech CSE</td>
+                                <td>Delhi</td>
+                                <td>01-05-2024</td>
+                                <td>
+                                    <a class="action-btn edit-btn" href="editStudents.html"><i class="fa-solid fa-pen-to-square"></i></a>
+                                    <button class="action-btn delete-btn" type="button"><i class="fa-solid fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr data-course="B.Tech AI" data-gender="Female">
+                                <td>2</td>
+                                <td><div class="student-photo">PS</div></td>
+                                <td>Pooja Sharma</td>
+                                <td>pooja@gmail.com</td>
+                                <td>8765432109</td>
+                                <td>B.Tech AI</td>
+                                <td>Mumbai</td>
+                                <td>02-05-2024</td>
+                                <td>
+                                    <a class="action-btn edit-btn" href="editStudents.html"><i class="fa-solid fa-pen-to-square"></i></a>
+                                    <button class="action-btn delete-btn" type="button"><i class="fa-solid fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr data-course="B.Tech ECE" data-gender="Male">
+                                <td>3</td>
+                                <td><div class="student-photo">RV</div></td>
+                                <td>Rahul Verma</td>
+                                <td>rahul@gmail.com</td>
+                                <td>7654321098</td>
+                                <td>B.Tech ECE</td>
+                                <td>Lucknow</td>
+                                <td>03-05-2024</td>
+                                <td>
+                                    <a class="action-btn edit-btn" href="editStudents.html"><i class="fa-solid fa-pen-to-square"></i></a>
+                                    <button class="action-btn delete-btn" type="button"><i class="fa-solid fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr data-course="B.Tech ML" data-gender="Female">
+                                <td>4</td>
+                                <td><div class="student-photo">SP</div></td>
+                                <td>Sneha Patel</td>
+                                <td>sneha@gmail.com</td>
+                                <td>6543210987</td>
+                                <td>B.Tech ML</td>
+                                <td>Ahmedabad</td>
+                                <td>04-05-2024</td>
+                                <td>
+                                    <a class="action-btn edit-btn" href="editStudents.html"><i class="fa-solid fa-pen-to-square"></i></a>
+                                    <button class="action-btn delete-btn" type="button"><i class="fa-solid fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr data-course="B.Tech Mechanical" data-gender="Male">
+                                <td>5</td>
+                                <td><div class="student-photo">VS</div></td>
+                                <td>Vikash Singh</td>
+                                <td>vikash@gmail.com</td>
+                                <td>5432109876</td>
+                                <td>B.Tech Mechanical</td>
+                                <td>Kanpur</td>
+                                <td>05-05-2024</td>
+                                <td>
+                                    <a class="action-btn edit-btn" href="editStudents.html"><i class="fa-solid fa-pen-to-square"></i></a>
+                                    <button class="action-btn delete-btn" type="button"><i class="fa-solid fa-trash"></i></button>
+                                </td>
+                            </tr>
+                            <tr data-course="B.Tech Civil" data-gender="Female">
+                                <td>6</td>
+                                <td><div class="student-photo">NG</div></td>
+                                <td>Neha Gupta</td>
+                                <td>neha@gmail.com</td>
+                                <td>4321098765</td>
+                                <td>B.Tech Civil</td>
+                                <td>Jaipur</td>
+                                <td>06-05-2024</td>
+                                <td>
+                                    <a class="action-btn edit-btn" href="editStudents.html"><i class="fa-solid fa-pen-to-square"></i></a>
+                                    <button class="action-btn delete-btn" type="button"><i class="fa-solid fa-trash"></i></button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="table-footer">
+                    <p id="tableInfo">Showing 1 to 6 of 6 entries</p>
+                    <div class="pagination">
+                        <button type="button">Previous</button>
+                        <button class="page-active" type="button">1</button>
+                        <button type="button">Next</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="view.js"></script>
+</body>
+</html>
